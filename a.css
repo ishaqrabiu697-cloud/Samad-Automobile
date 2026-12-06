@@ -1,0 +1,525 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: rgb(2, 2, 39);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.rt {
+    background-color: rgb(1, 1, 39);
+    color: wheat;
+    min-height: 70px;
+    padding: 12px 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.rt > a:first-child {
+    margin-right: auto;
+}
+
+.ha,
+.has {
+    color: white;
+    margin: 0;
+    padding: 8px 5px;
+    transition: color 0.3s ease;
+}
+
+.ha:hover,
+.has:hover,
+.ha:active,
+.has:active {
+    color: rgb(233, 157, 15);
+}
+
+.car {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    background-color: #f39c12;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 14px;
+    margin: 0;
+
+    cursor: pointer;
+    font-size: 14px;
+    transition: transform 0.3s ease,
+                background-color 0.3s ease;
+}
+
+.yellow-car-svgs {
+    width: 18px;
+    height: 18px;
+    fill: black;
+    flex-shrink: 0;
+}
+
+.car:hover {
+    transform: scale(1.04);
+    background-color: #f9ad2b;
+}
+
+
+
+.header {
+    background-image: url("Screenshot 2026-09-29 175830.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    min-height: 293px;
+    color: white;
+    margin: 0;
+}
+.nav-links{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    padding-right: 190px;
+}
+.zz{
+    color: rgb(233, 157, 15);
+    text-decoration: underline;
+}
+
+.t {
+    padding: 65px 7% 45px;
+    margin: 0;
+    text-align: left;
+}
+
+.t h1 {
+    font-size: clamp(30px, 4vw, 48px);
+    margin: 15px 0;
+}
+
+.t h4 {
+    font-weight: normal;
+    line-height: 1.6;
+}
+
+.Q {
+    color: rgb(233, 157, 15);
+}
+
+.I {
+    color: rgb(233, 157, 15);
+}
+
+
+/* =========================
+   OUR STORY SECTION
+========================= */
+
+.mid {
+    background-color: white;
+    color: navy;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+
+    padding: 55px 6%;
+    margin: 0;
+    width: 100%;
+}
+
+.we {
+    flex: 1 1 400px;
+    min-width: 0;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.e {
+    color: rgb(233, 157, 15);
+    font-size: 11px;
+}
+
+.a {
+    font-family: Cambria, Cochin, Georgia,
+                 Times, "Times New Roman", serif;
+    font-size: larger;
+}
+
+.d {
+    max-width: 100%;
+    color: rgb(3, 3, 143);
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.s {
+    font-family: Arial, Helvetica, sans-serif;
+    transform: skewX(-10deg);
+    font-size: 20px;
+    font-style: italic;
+}
+
+.k {
+    display: inline-block;
+    background-color: rgb(241, 181, 67);
+    color: black;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 15px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.k:hover {
+    background-color: #f39c12;
+}
+
+.ce {
+    flex: 1 1 400px;
+    width: 100%;
+    max-width: 586px;
+    height: 37em;
+    aspect-ratio: 586 / 420;
+    object-fit: cover;
+    margin: 0;
+    border-radius: 8px;
+}
+
+
+/* =========================
+   COMPANY STATISTICS
+========================= */
+
+.icons {
+    background-color: rgb(1, 1, 27);
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 60px;
+
+    width: 100%;
+    padding: 35px 20px;
+    margin: 0;
+    font-style: italic;
+}
+
+.reed,
+.me {
+    flex: 0 1 220px;
+    text-align: center;
+    padding: 20px;
+    transition: transform 0.3s ease;
+}
+
+.reed:hover,
+.me:hover {
+    transform: scale(1.05);
+}
+
+.yellow-car-svg,
+.customer-svg {
+    width: 32px;
+    height: 32px;
+    fill: #f39c12;
+}
+
+.m {
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+.w {
+    display: block;
+    font-size: 14px;
+}
+
+
+/* =========================
+   OUR VALUES
+========================= */
+
+.fo {
+    background-color: white;
+    color: navy;
+    padding: 50px 6%;
+}
+
+.NEW {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.ei {
+    color: rgb(233, 157, 15);
+    font-size: 25px;
+}
+
+.ww {
+    color: rgb(8, 8, 219);
+    font-size: 25px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background-color: rgb(2, 2, 39);
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 35px;
+
+    padding: 30px 6%;
+    margin: 0;
+}
+
+.tr {
+    height: auto;
+    max-width: 220px;
+}
+
+.ql {
+    color: white;
+    padding-top: 20px;
+    margin: 0;
+}
+
+.bw {
+    padding-left: 0;
+    list-style: none;
+    margin: 10px 0 0;
+}
+
+.bw li {
+    margin-bottom: 8px;
+}
+
+.z {
+    color: white;
+    line-height: 1.8;
+    transition: color 0.3s ease;
+}
+
+.z:hover {
+    color: rgb(233, 157, 15);
+}
+
+.qli {
+    color: white;
+    margin: 0;
+    line-height: 2.2;
+}
+
+.qli img {
+    width: 14px;
+    height: 14px;
+    object-fit: contain;
+    vertical-align: middle;
+}
+
+.gi {
+    line-height: 2;
+}
+
+.qa {
+    background-color: rgb(2, 2, 39);
+    border: none;
+    border-top: 1px solid #34344b;
+    height: 1px;
+    margin: 0;
+}
+
+.FOOTEST {
+    background-color: rgb(2, 2, 39);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin: 0;
+}
+
+
+/* =========================
+   TABLET: 900px AND BELOW
+========================= */
+
+@media (max-width: 900px) {
+
+    .rt {
+        padding: 15px 20px;
+        gap: 12px;
+    }
+
+    .ha,
+    .has {
+        margin: 0;
+    }
+
+    .mid {
+        padding: 40px 5%;
+        gap: 25px;
+    }
+
+    .we {
+        flex-basis: 300px;
+        font-size: 16px;
+    }
+
+    .ce {
+        flex-basis: 300px;
+    }
+
+    .icons {
+        gap: 25px;
+    }
+
+    .footer {
+        gap: 25px;
+    }
+}
+
+
+/* =========================
+   PHONE: 600px AND BELOW
+========================= */
+
+@media (max-width: 600px) {
+
+    .rt {
+        justify-content: center;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .rt > a:first-child {
+        width: 100%;
+        margin: 0 0 5px;
+        text-align: center;
+    }
+
+    .rt > a:first-child img {
+        width: 180px;
+        height: auto;
+    }
+
+    .ha,
+    .has {
+        font-size: 13px;
+        padding: 5px 2px;
+    }
+
+    .car {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+
+    .header {
+        min-height: 250px;
+    }
+
+    .t {
+        padding: 45px 20px;
+    }
+
+    .t h4 {
+        font-size: 15px;
+    }
+
+    .mid {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 35px 20px;
+        gap: 25px;
+    }
+
+    .we {
+        width: 100%;
+        flex: 1 1 auto;
+        font-size: 16px;
+    }
+
+    .d {
+        width: 100%;
+    }
+
+    .ce {
+        width: 100%;
+        max-width: 100%;
+        flex: none;
+    }
+
+    .icons {
+        flex-direction: column;
+        gap: 10px;
+        padding: 25px 15px;
+    }
+
+    .reed,
+    .me {
+        flex-basis: auto;
+        width: 100%;
+    }
+
+    .fo {
+        padding: 35px 20px;
+    }
+
+    .ei,
+    .ww {
+        font-size: 22px;
+    }
+
+    .footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 30px 20px;
+    }
+
+    .ql,
+    .qli {
+        margin: 0;
+        padding-top: 0;
+    }
+
+    .FOOTEST {
+        font-size: 13px;
+        padding: 15px 10px;
+    }
+}

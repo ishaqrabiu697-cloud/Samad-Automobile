@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Samad Autos</title>
+    <meta name="description"
+          content="Contact Samad Autos for vehicle sales, enquiries, and automotive services.">
+
+    <link rel="stylesheet" href="contact.css">
+    <script src="contact.js" defer></script>
+</head>
+
+<body>
+
+        <header class="rt">
+        <a href="home.html" aria-label="Samad Autos Home">
+            <img
+                alt="Samad Autos logo"
+                src="Screenshot 2026-09-29 121513 - Copy - Copy.png"
+                height="21"
+                width="210"
+            >
+        </a>
+
+        <nav aria-label="Main navigation">
+            <a class="ha" href="home.html">Home</a>
+            <a class="ha" href="about.html">About</a>
+            <a class="ha" href="vehicles.html">Vehicles</a>
+            <a class="ha" href="services.html">Services</a>
+            <a class="haa" href="contact.html">Contact</a>
+        </nav>
+
+        <a href="vehicles.html" class="car">
+            <svg
+                class="yellow-car-svgs"
+                viewBox="0 0 512 512"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+            >
+                <path d="M135.2 117.4L109.1 192H402.9l-26.1-74.6C372.3 104.6 360.2 96 346.6 96H165.4c-13.6 0-25.7 8.6-30.2 21.4zM39.6 196.8L17 261.5C6.4 291.6 24 324 55.9 324H64v92c0 17.7 14.3 32 32 32h32c17.7 0 32-14.3 32-32V324H352v92c0 17.7 14.3 32 32 32h32c17.7 0 32-14.3 32-32V324h8.1c31.9 0 49.5-32.4 38.9-62.5l-22.6-64.7c-5.7-16.2-19.1-28.7-35.8-34.1L383.6 112c-15.5-5-32-7.7-48.6-7.7H177c-16.7 0-33.1 2.6-48.6 7.7L42.5 162.7c-16.7 5.4-30 17.9-35.8 34.1zM96 260a28 28 0 1 1 0 56 28 28 0 0 1 0-56zm320 56a28 28 0 1 1 0-56 28 28 0 0 1 0 56z"/>
+            </svg>
+            View Vehicles
+        </a>
+    </header>
+
+    <main>
+        
+        <section class="contact-hero">
+            <div class="hero-content">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h1>Contact <span>      Us</span></h1>
+                <p>
+                    Have a question or looking for your next car?
+                    We're here to help you find the right solution.
+                </p>
+            </div>
+        </section>
+
+        
+        <section class="contact-section">
+            <div class="contact-info">
+                <p class="eyebrow">GET IN TOUCH</p>
+                <h2>We're here to <span>help</span></h2>
+
+                <p class="intro">
+                    Reach out to us for vehicle enquiries, sales,
+                    servicing, and any other questions.
+                </p>
+
+                <div class="info-item">
+                    <div class="info-icon" aria-hidden="true">☎</div>
+                    <div>
+                        <h3>Call Us</h3>
+                        <p>Speak with our team directly.</p>
+                        <a href="tel:+234XXXXXXXXXX">
+                            +234 8142252461
+                        </a>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon" aria-hidden="true">✉</div>
+                    <div>
+                        <h3>Email Us</h3>
+                        <p>Send us your questions.</p>
+                        <a href="mailto:ishaqrabiu697@gmail.com"
+                           target="_blank" rel="ishaqrabiu697@gmail.com">
+                            ishaqrabiu697@gmail.com
+                        </a>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon" aria-hidden="true">⌖</div>
+                    <div>
+                        <h3>Visit Us</h3>
+                        <p>Our dealership location</p>
+                        <p>Kano, Nigeria</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon" aria-hidden="true">↗</div>
+                    <div>
+                        <h3>Follow Us</h3>
+                        <p>Connect with Samad Autos online.</p>
+                        <div class="social-links">
+                            <a href="https://www.instagram.com/ishaqrabiu37/"
+                               target="_blank" rel="ishaqrabiu37">
+                                Instagram
+                            </a>
+                            <a href="https://www.facebook.com/profile.php?id=61568666850974"
+                               target="_blank" rel="noopener noreferrer">
+                                Facebook
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <a class="whatsapp-button"
+                   href="https://wa.me/2348142252461"
+                   target="_blank" rel="noopener noreferrer">
+                    Chat with us on WhatsApp ↗
+                </a>
+            </div>
+
+            <!-- Contact form -->
+            <div class="contact-form-container">
+                <p class="eyebrow">SEND US A MESSAGE</p>
+                <h2>We'd love to hear from you</h2>
+                <p class="form-intro">
+                    Fill in the details below to contact our team.
+                </p>
+
+                <form id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName"
+                                   name="fullName"
+                                   placeholder="Your full name"
+                                   autocomplete="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email"
+                                   name="email"
+                                   placeholder="you@example.com"
+                                   autocomplete="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="Vehicle enquiry">
+                                Vehicle enquiry
+                            </option>
+                            <option value="Vehicle purchase">
+                                Vehicle purchase
+                            </option>
+                            <option value="Car servicing">
+                                Car servicing
+                            </option>
+                            <option value="Partnership">
+                                Partnership
+                            </option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message *</label>
+                        <textarea id="message" name="message"
+                                  rows="6"
+                                  placeholder="How can we help you?"
+                                  required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-button">
+                        Send Message <span>➤</span>
+                    </button>
+
+                    <p id="formStatus" class="form-status"
+                       role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+     <footer class="footer">
+        <div>
+            <h5>
+                <img
+                    class="tr"
+                    alt="Samad Autos logo"
+                    src="Screenshot 2026-09-29 121513 - Copy - Copy.png"
+                    height="37"
+                    width="220"
+                >
+            </h5>
+            <strong>Quality Cars, Trusted Services</strong>
+        </div>
+        <div class="ql">
+            <strong>Quick Links</strong>
+
+            <ul class="bw">
+                <li><a href="home.html" class="z">Home</a></li>
+                <li><a href="about.html" class="z">About</a></li>
+                <li><a href="vehicles.html" class="z">Vehicles</a></li>
+                <li><a href="services.html" class="z">Services</a></li>
+                <li><a href="contact.html" class="z">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="qli">
+            <strong class="gi">Contact Info</strong><br>
+
+            <a
+                href="https://wa.me/2348142252461"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="z">
+                <img src="whatsap.jpg" alt="" height="13" width="13">
+                Chat with us
+            </a><br>
+
+            <a href="tel:+2348142242561" class="z">
+                <img src="call.png" alt="" height="13" width="13">
+                Call us
+            </a><br>
+
+            <a href="mailto:ishaqrabiu697@gmail.com" class="z">
+                <img src="email.png" alt="" height="13" width="13">
+                Email us
+            </a>
+        </div>
+
+    </footer>
+
+    <hr class="qa">
+
+    <div class="FOOTEST">
+        &copy; 2026 Samad Autos. All rights reserved.
+    </div>
+
+</body>
+</html>
