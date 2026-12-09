@@ -4,12 +4,9 @@ on:
   workflow_dispatch:
 
 jobs:
- greeting:
-   runs-on: ubuntu-lates
-   
-   steps:
-      - name: say hello
-      run: echo "Hello my github workflow is working."
+  greeting:
+    runs-on: ubuntu-latest
 
-  
-    
+    steps:
+      - name: Say hello
+        run: echo "Hello! My GitHub Actions workflow is working."
